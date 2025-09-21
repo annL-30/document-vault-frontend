@@ -1,0 +1,317 @@
+/* General reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* Global container */
+.App {
+  text-align: center;
+}
+
+/* Header styling */
+.App-header {
+  background-color: #06402b; /* TUA green */
+  padding: 1.5rem;
+  color: white;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.App-header p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+/* ------------------ LOGIN PAGE ------------------ */
+.Login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f4f7f9;
+}
+
+.Login-card {
+  max-width: 400px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.Login-logo {
+  width: 100px; /* 🔹 Adjusted to a smaller, cleaner size */
+  margin-bottom: 1rem;
+}
+
+.Login-card h2 {
+  margin-bottom: 1.5rem;
+}
+
+.Login-form input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.Login-form button {
+  background-color: #06402b;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.Login-form button:hover {
+  background-color: #046c44;
+}
+
+/* ------------------ DASHBOARD ------------------ */
+/* ✅ Dashboard buttons styling */
+.dashboard-actions {
+  margin: 1rem 0;
+  display: flex;
+  gap: 1rem; /* space between buttons */
+  justify-content: center;
+}
+
+.dashboard-actions button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+/* Different colors per button */
+.btn-upload {
+  background-color: #06402b; /* TUA green */
+}
+.btn-upload:hover {
+  background-color: #046c44;
+}
+
+.btn-admin {
+  background-color: #007bff; /* blue */
+}
+.btn-admin:hover {
+  background-color: #0056b3;
+}
+
+.btn-logout {
+  background-color: #dc3545; /* red */
+}
+.btn-logout:hover {
+  background-color: #a71d2a;
+}
+
+/* ------------------ ADMIN PANEL ------------------ */
+.AdminPanel {
+  padding: 2rem;
+  text-align: left;
+}
+
+.AdminPanel h2 {
+  color: #06402b;
+  margin-bottom: 1rem;
+}
+
+/* Tabs */
+.AdminPanel .tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.AdminPanel .tabs button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #e9ecef;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.AdminPanel .tabs button.active {
+  background-color: #06402b;
+  color: white;
+}
+
+.AdminPanel .tabs button:hover {
+  background-color: #cdd3d8;
+}
+
+/* Users & Logs Tables */
+.AdminPanel table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.AdminPanel th,
+.AdminPanel td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.AdminPanel th {
+  background-color: #06402b;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.AdminPanel td {
+  font-size: 0.9rem;
+}
+
+.AdminPanel button {
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.AdminPanel button:hover {
+  opacity: 0.9;
+}
+
+.AdminPanel button:first-of-type {
+  background-color: #ffc107;
+  color: black;
+}
+
+.AdminPanel button:last-of-type {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Add User Form */
+.add-user-form {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.add-user-form input,
+.add-user-form select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-user-form button {
+  background-color: #06402b;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+}
+
+.add-user-form button:hover {
+  background-color: #046c44;
+}
+
+/* ------------------ FOOTER ------------------ */
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #06402b; /* ✅ Restored TUA green */
+  color: white;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 4px solid #ffc107; /* gold accent */
+}
+
+/* ------------------ BACK BUTTON ------------------ */
+.AdminPanel .back-button {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.AdminPanel .back-button:hover {
+  background-color: #5a6268;
+}
+
+/* ✅ Reusable table styling (Dashboard + Admin) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: #06402b; /* TUA green */
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* ✅ Table Action Buttons */
+table button {
+  padding: 0.4rem 0.8rem;
+  margin-right: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+/* Edit button = blue */
+table button:first-of-type {
+  background-color: #007bff;
+}
+table button:first-of-type:hover {
+  background-color: #0056b3;
+}
+
+/* Delete button = red */
+table button:last-of-type {
+  background-color: #dc3545;
+}
+table button:last-of-type:hover {
+  background-color: #a71d2a;
+}
